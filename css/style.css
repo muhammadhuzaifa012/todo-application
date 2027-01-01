@@ -1,0 +1,194 @@
+/* ===== My Daily Tasks — Main Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6fb;
+  color: #222;
+}
+
+.app-header {
+  background-color: #2f54eb;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.app-header h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 860px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+section {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #2f54eb;
+}
+
+/* ===== Add Task Form ===== */
+.task-form {
+  display: flex;
+  gap: 14px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 160px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border: 1px solid #c9d2e8;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.btn-add {
+  background-color: #2f54eb;
+  color: #ffffff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  background-color: #1d39c4;
+}
+
+/* ===== Filter Buttons ===== */
+.filters {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-filter {
+  padding: 8px 18px;
+  border: 1px solid #2f54eb;
+  background-color: #ffffff;
+  color: #2f54eb;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-filter.active {
+  background-color: #2f54eb;
+  color: #ffffff;
+}
+
+/* ===== Task List ===== */
+.task-list {
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 10px;
+  border-bottom: 1px solid #e6eaf5;
+  flex-wrap: wrap;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 16px;
+  min-width: 180px;
+}
+
+.task-date {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Priority Labels */
+.priority {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: #ffffff;
+}
+
+.priority.low {
+  background-color: #52c41a;
+}
+
+.priority.medium {
+  background-color: #faad14;
+}
+
+.priority.high {
+  background-color: #f5222d;
+}
+
+/* Completed Task */
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.btn-edit,
+.btn-delete {
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.btn-edit {
+  background-color: #13c2c2;
+}
+
+.btn-delete {
+  background-color: #ff4d4f;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 18px;
+  color: #666;
+  font-size: 14px;
+}

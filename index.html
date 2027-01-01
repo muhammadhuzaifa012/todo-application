@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+</head>
+<body>
+
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p class="tagline">Plan your day, one task at a time.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Add Task Form -->
+    <section class="add-task">
+      <h2>Add a New Task</h2>
+      <form class="task-form">
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" placeholder="e.g. Complete HTML exercise">
+        </div>
+        <div class="form-group">
+          <label for="task-date">Due Date</label>
+          <input type="date" id="task-date">
+        </div>
+        <div class="form-group">
+          <label for="task-priority">Priority</label>
+          <select id="task-priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filters">
+      <button class="btn-filter active">All</button>
+      <button class="btn-filter">Active</button>
+      <button class="btn-filter">Completed</button>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list-section">
+      <h2>Your Tasks</h2>
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Complete DigiSkills hands-on exercise</span>
+          <span class="priority high">High</span>
+          <span class="task-date">Due: 02 Jan 2027</span>
+          <button class="btn-edit">Edit</button>
+          <button class="btn-delete">Delete</button>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Practice CSS Flexbox layout</span>
+          <span class="priority medium">Medium</span>
+          <span class="task-date">Due: 03 Jan 2027</span>
+          <button class="btn-edit">Edit</button>
+          <button class="btn-delete">Delete</button>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" class="task-check" checked>
+          <span class="task-title">Install VS Code and Git</span>
+          <span class="priority low">Low</span>
+          <span class="task-date">Due: 01 Jan 2027</span>
+          <button class="btn-edit">Edit</button>
+          <button class="btn-delete">Delete</button>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Revise semantic HTML tags</span>
+          <span class="priority medium">Medium</span>
+          <span class="task-date">Due: 04 Jan 2027</span>
+          <button class="btn-edit">Edit</button>
+          <button class="btn-delete">Delete</button>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Push project to GitHub</span>
+          <span class="priority high">High</span>
+          <span class="task-date">Due: 02 Jan 2027</span>
+          <button class="btn-edit">Edit</button>
+          <button class="btn-delete">Delete</button>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" class="task-check">
+          <span class="task-title">Read about responsive design</span>
+          <span class="priority low">Low</span>
+          <span class="task-date">Due: 05 Jan 2027</span>
+          <button class="btn-edit">Edit</button>
+          <button class="btn-delete">Delete</button>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>My Daily Tasks &copy; 2027 — Built with HTML &amp; CSS</p>
+  </footer>
+
+</body>
+</html>
